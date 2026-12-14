@@ -1,0 +1,14 @@
+﻿Paramètre;Valeur
+Météo;sec
+Type de choc;vehicule_vehicule
+Vitesse à l'impact V1 (m/s);3.00
+Freinage nécessaire V1 (m);0.51
+Responsabilité V1 (%);50.0
+Vitesse à l'impact V2 (m/s);5.00
+Freinage nécessaire V2 (m);1.42
+Responsabilité V2 (%);50.0
+Responsabilité Infrastructure (%);0.0
+
+Facteurs retenus
+Véhicule 1 : distance de freinage insuffisante (poids 35)
+Véhicule 2 : distance de freinage insuffisante (poids 35)

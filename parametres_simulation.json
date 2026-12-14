@@ -1,0 +1,1 @@
+{"meteo": "sec", "restitution": 0.2, "description_env": "", "vehicules": [{"pos": [-3.0, 0.0], "angle": 0.0, "vitesse": 3.0}, {"pos": [0.0, -3.0], "angle": 90.0, "vitesse": 3.0}, {"pos": [0.0, -5.0], "angle": 90.0, "vitesse": 5.0}], "obstacle": null}
